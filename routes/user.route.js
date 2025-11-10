@@ -9,6 +9,7 @@ const userRouter = express.Router();
 
 userRouter.post("/register",(req,res) => {
     const {password} = req.body;
+    console.log("i am running")
     
     bcrypt.hash(password, 5, async(err, hash)=>{
         try {
